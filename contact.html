@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Taquizas Julian</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="header-brand">
+        <div class="header-logo">
+            <img src="logo.png" alt="Taquizas Julian" style="width: 130px;" />
+        </div>
+        <div class="header-title">
+          <span>Authentic Taquiza Catering</span>
+          Taquizas Julian
+        </div>
+      </a>
+      <nav class="header-nav">
+        <a href="menu.html">Menu</a>
+        <a href="catering.html">Catering / Taquizas</a>
+        <a href="story.html">Our Story</a>
+        <a href="contact.html" class="nav-cta active">Contact Us</a>
+      </nav>
+    </div>
+    <div class="header-stripe"></div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <p class="page-hero-eyebrow">Get in Touch</p>
+      <h1 class="page-hero-title">Contact <em>Us</em></h1>
+    </div>
+
+    <section class="section">
+      <div class="container--narrow">
+        <p class="section-eyebrow">Book Your Event</p>
+        <h2 class="section-title">Let's make it happen</h2>
+        <p class="section-sub">Fill out the form below and we'll reach out to confirm your event details. We typically respond within 24 hours.</p>
+
+        <div class="form-card">
+          <div id="form-success" class="form-success hidden">
+            <div class="success-icon">&#10003;</div>
+            <h3>Request received!</h3>
+            <p>We'll get back to you shortly to confirm your event.</p>
+          </div>
+          <form id="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Maria Gonzalez" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="(510) 555-0123" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="maria@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="date">Event Date *</label>
+                <input type="date" id="date" name="date" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <input type="number" id="guests" name="guests" placeholder="e.g. 75" min="50" required />
+              </div>
+              <div class="form-group">
+                <label for="package">Package</label>
+                <select id="package" name="package">
+                  <option value="">Select a package</option>
+                  <option value="50">50 Guests – Starter</option>
+                  <option value="100">100 Guests – Full Fiesta</option>
+                  <option value="custom">Custom / Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="location">Event Location / City *</label>
+              <input type="text" id="location" name="location" placeholder="e.g. Oakland, CA" required />
+            </div>
+            <div class="form-group">
+              <label>Meat Preferences</label>
+              <div class="checkbox-grid">
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Asada" /> Asada</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Al Pastor" /> Al Pastor</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Chicken" /> Chicken</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Birria" /> Birria</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Chorizo" /> Chorizo</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Tripa" /> Tripa</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Cabeza" /> Cabeza</label>
+                <label class="checkbox-label"><input type="checkbox" name="meats" value="Carnitas" /> Carnitas</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Extras / Add-ons</label>
+              <div class="checkbox-grid">
+                <label class="checkbox-label"><input type="checkbox" name="extras" value="Quesabirrias" /> Quesabirrias</label>
+                <label class="checkbox-label"><input type="checkbox" name="extras" value="Extra Agua Fresca" /> Extra Agua Fresca</label>
+                <label class="checkbox-label"><input type="checkbox" name="extras" value="Chips" /> Chips</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Anything else we should know?</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Event type, venue details, special requests..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submit-btn">Send Booking Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-logo">Taquizas Julian</p>
+      <p>Authentic taquiza catering for your events &middot; Bay Area, CA</p>
+      <p><a href="https://instagram.com/taquizasjulian_" target="_blank">@taquizasjulian_</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
